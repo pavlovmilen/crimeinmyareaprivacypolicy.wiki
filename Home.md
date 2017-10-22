@@ -1,7 +1,4 @@
-<section  class="paragraph paragraph--type--text paragraph--view-mode--default">
-    <div>
-        
-            <div class="clearfix text-formatted field field--name-field-text field--type-text-long field--label-hidden field__item"><h2>About this policy</h2>
+<h2>About this policy</h2>
 
 <p>This privacy policy discloses the privacy practices for:</p>
 
@@ -33,5 +30,3 @@
 <p>If you feel that we are not abiding by this privacy policy, you should contact us immediately via email at crossplatappdeveloper@gmail.com</p>
 </div>
       
-    </div>
-</section>
