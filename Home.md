@@ -3,7 +3,7 @@
 <p>This privacy policy discloses the privacy practices for:</p>
 
 <ol><li>
-	<p>Milen Pavlov's Alexa Skill - Crime in my area </p>
+	<p>Crime in my area Alexa Skill</p>
 	</li>
 </ol><p> </p>
 
