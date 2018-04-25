@@ -22,7 +22,9 @@
 </ol><h2>Information Collection, Use, and Sharing</h2>
 
 <p>No information is collected via this skill </p>
-
+<p>This skill does not allow users to make purchases or spend real money</p>
+<p>This skill does not target children under age of 13</p>
+<p>This skill does not contain advertising</p>
 <h2>Updates </h2>
 
 <p>Our Privacy Policy may change from time to time and all updates will be posted on this page. </p>
